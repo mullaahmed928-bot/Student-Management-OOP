@@ -1,0 +1,23 @@
+{
+    "students": [
+        {
+            "student_id": "S001",
+            "name": "Aarav Shah",
+            "marks": {
+                "C101": [
+                    85.0,
+                    91.0
+                ]
+            }
+        }
+    ],
+    "courses": [
+        {
+            "course_id": "C101",
+            "name": "Python Programming",
+            "enrolled_student_ids": [
+                "S001"
+            ]
+        }
+    ]
+}
